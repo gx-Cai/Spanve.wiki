@@ -53,3 +53,5 @@ spanve.save('result.csv')
 X = adata_preprocess(adata)
 X_ = spanve.impute_from_graph(X[:,spanve.rejects])
 ```
+#### Toturial
+[Toturial in Github wiki](https://github.com/gx-Cai/Spanve/wiki/Tutorial)
